@@ -1,6 +1,6 @@
 We have a "Deploy to Replit" button for those people that like Replit ( Railway better ). We do not recommend using Replit.
 
-Here it is again, if you want it:
+## The deploy button, if you want it
 
 <a href="https://repl.it/github/IDontCodee/Incognito"><img height="30px" src="https://raw.githubusercontent.com/IDontCodee/Incognito/main/deploy/replit.svg"><img></a>
 
