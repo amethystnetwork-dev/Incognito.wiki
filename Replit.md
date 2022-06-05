@@ -1,9 +1,5 @@
 We have a "Deploy to Replit" button for those people that like Replit ( Railway better ). We do not recommend using Replit.
 
-## The deploy button again, if you want it
-
-<a href="https://repl.it/github/IDontCodee/Incognito"><img height="30px" src="https://raw.githubusercontent.com/IDontCodee/Incognito/main/deploy/replit.svg"><img></a>
-
 ## Why Replit bad?
 
 * They do not allow unblockers on their site.
