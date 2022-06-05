@@ -15,4 +15,4 @@ You are probally better off going back to the README and deploying this on Railw
 
 Or, click this button:
 
-<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ?mute=1&autoplay=1"><img height="30px" src="https://img.shields.io/badge/Rickroll-A6A9AA?style=for-the-badge&logoColor=white"><img></a>
+<a href="https://www.youtube-nocookie.com/embed/H8ZH_mkfPUY?mute=1&autoplay=1"><img height="30px" src="https://img.shields.io/badge/Rickroll-A6A9AA?style=for-the-badge&logoColor=white"><img></a>
