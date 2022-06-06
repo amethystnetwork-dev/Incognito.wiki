@@ -5,6 +5,7 @@ We have a "Deploy to Replit" button for those people that like Replit ( Railway 
 * They do not allow unblockers on their site.
 * You WILL get banned if you host a unblocker on Replit
 * It is SLOW
+* Deployment takes a looooong time
 * Replit likes to break itself
 * Railway is faster and also way better
 
