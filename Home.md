@@ -14,7 +14,7 @@ Also check out [Fog Network](https://github.com/FogNetwork/), they make nice pro
 
 Incognito uses Ultraviolet as its only proxy.
 
-Here is a link to the GitHub repo for Ultraviolet: [Ultraviolet (Node)](https://github.com/titaniumnetwork-dev/Ultraviolet-Node)
+Check [Proxy sources](https://github.com/IDontCodee/Incognito#proxy-sources) for a link to the Ultraviolet GitHub repo.
 
 ## Unsupported deploy methods
 
