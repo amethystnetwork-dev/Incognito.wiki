@@ -21,11 +21,3 @@ Also check out [Fog Network](https://github.com/FogNetwork/), they make nice pro
 Incognito uses Ultraviolet as its only proxy.
 
 Check [Proxy sources](https://github.com/IDontCodee/Incognito#proxy-sources) for a link to the Ultraviolet GitHub repo.
-
-## Unsupported deploy methods
-
-[![Deploy to Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://deploy.azure.com/?repository=https://github.com/IDontCodee/Incognito)
-
-[![Deploy to IBM Cloud](https://raw.githubusercontent.com/BinBashBanana/deploy-buttons/master/buttons/remade/ibmcloud.svg)](https://cloud.ibm.com/devops/setup/deploy?repository=https://github.com/IDontCodee/Incognito)
-
-[![Deploy to Amplify Console](https://raw.githubusercontent.com/BinBashBanana/deploy-buttons/master/buttons/remade/amplifyconsole.svg)](https://console.aws.amazon.com/amplify/home#/deploy?repo=https://github.com/IDontCodee/Incognito)
