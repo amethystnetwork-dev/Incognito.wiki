@@ -2,7 +2,7 @@ Welcome to the Incognito wiki!
 
 Here you can find info not on the README.
 
-## How to deploy to my own server?
+## How to deploy to my own server? And how to use replit?
 
 Check the sidebar please. I don't want to have to list every page I add on the homepage.
 
