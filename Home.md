@@ -2,6 +2,10 @@ Welcome to the Incognito wiki!
 
 Here you can find info not on the README.
 
+## How to deploy to my own server?
+
+Check the sidebar please. I don't want to have to list every page I add on the homepage.
+
 ## Is this official?
 
 This repo is not official.
