@@ -2,6 +2,19 @@ Welcome to the Incognito wiki!
 
 Here you can find info not on the README.
 
+## Is this official?
+
+This repo is not official.
+
+Check out [Caracal.js](https://github.com/caracal-js), he made Incognito!
+
+Also check out [Fog Network](https://github.com/FogNetwork/), they make nice proxy sites!
+
+## What proxies are used?
+
+Incognito uses Ultraviolet as its only proxy.
+
+Here is a link to the GitHub repo for Ultraviolet: [Ultraviolet (Node)](https://github.com/titaniumnetwork-dev/Ultraviolet-Node)
 
 ## Unsupported deploy methods
 
