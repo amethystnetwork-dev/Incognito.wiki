@@ -1,3 +1,5 @@
+If you need help, you can join [our discord](https://github.com/IDontCodee/Incognito#discord-server).
+
 ## Add Games
 
 More games can be added to Incog by editing gs.json in a format:
