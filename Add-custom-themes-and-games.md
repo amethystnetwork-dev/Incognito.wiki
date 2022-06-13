@@ -1,3 +1,5 @@
+## Add Games
+
 More games can be added to Incog by editing gs.json in a format:
 
 ```json
@@ -37,3 +39,5 @@ Working example:
       "title": "Flappy Bird"
     },
 ```
+
+## Add Themes
