@@ -43,3 +43,5 @@ Working example:
 ```
 
 ## Add Themes
+
+This part is coming soon!
