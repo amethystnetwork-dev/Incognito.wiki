@@ -6,7 +6,7 @@ Check [Proxy sources](https://github.com/IDontCodee/Incognito#proxy-sources) for
 
 ## Known Ultraviolet limitations.
 
-- Stuff that works on corrosion but not UV SW.
+- Stuff that works on Corrosion but not Ultraviolet.
   - Sites like GitHub will not work for a couple reasons, either:
     - A blocker extension catches on to the website being proxied and redirects to the "Website Blocked" page.
     - The site just won't load.
