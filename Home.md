@@ -14,10 +14,4 @@ This repo is not official.
 
 Check out [Caracal.js](https://github.com/caracal-js), he made Incognito!
 
-Also check out [Fog Network](https://github.com/FogNetwork/), they make nice proxy sites!
-
-## What proxies are used?
-
-Incognito uses Ultraviolet as its only proxy.
-
-Check [Proxy sources](https://github.com/IDontCodee/Incognito#proxy-sources) for a link to the Ultraviolet GitHub repo.
+Also check out [Fog Network](https://github.com/FogNetwork/), they make nice proxy sites! ( Update: Fog left the proxy community. Check out the fork of Tsunami: https://github.com/IDontCodee/Tsunami-2.0 )
