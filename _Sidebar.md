@@ -1,0 +1,13 @@
+<div align="center">
+         
+<img style="border-radius:50%" height="150px" src="https://raw.githubusercontent.com/IDontCodee/Incognito/main/static/index.svg">
+
+<h1>Incognito Wiki</h1>
+
+</div>
+
+* [Add custom themes & Games](https://github.com/IDontCodee/Incognito/wiki/Add-custom-themes-and-games)
+* [Use on your own server](https://github.com/IDontCodee/Incognito/wiki/Use-on-your-own-server)
+* [What proxies are used?](https://github.com/IDontCodee/Incognito/wiki/What-proxies-are-used%3F)
+
+![](https://discordapp.com/api/guilds/985982201302769765/widget.png?style=banner3)
