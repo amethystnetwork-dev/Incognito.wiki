@@ -1,8 +1,12 @@
-<div align="center" href="https://github.com/IDontCodee/Incognito/wiki">
+<div align="center">
          
+<a href="https://github.com/IDontCodee/Incognito/wiki">
+
 <img style="border-radius:50%" height="150px" src="https://raw.githubusercontent.com/IDontCodee/Incognito/main/static/index.svg">
 
 <h1>Incognito Wiki</h1>
+
+</a>
 
 </div>
 
