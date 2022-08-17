@@ -1,4 +1,4 @@
-If you need help, you can join [our discord](https://github.com/IDontCodee/Incognito#discord-server).
+If you need help, you can join [our discord](https://discord.gg/J3VPy5Vy8x).
 
 ## Add Games
 
