@@ -10,4 +10,4 @@
 * [Use on your own server](https://github.com/IDontCodee/Incognito/wiki/Use-on-your-own-server)
 * [What proxies are used?](https://github.com/IDontCodee/Incognito/wiki/What-proxies-are-used%3F)
 
-![](https://discordapp.com/api/guilds/985982201302769765/widget.png?style=banner3)
+[![](https://discordapp.com/api/guilds/985982201302769765/widget.png?style=banner3)](https://discord.gg/J3VPy5Vy8x)
