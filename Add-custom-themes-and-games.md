@@ -2,13 +2,13 @@ If you need help, you can join [our discord](https://discord.gg/J3VPy5Vy8x).
 
 ## Add Games
 
-More games can be added to Incog by editing gs.json in a format:
+More games can be added to Incog by editing gs.json in a format, displayed in this example:
 
 ```json
     {
       "img": "./img/gs/game.jpg",
       "location": "./source/gameloc/",
-      "category": "",
+      "category": "Category",
       "title": "Game Title"
     },
 ````
