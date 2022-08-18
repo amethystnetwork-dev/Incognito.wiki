@@ -1,8 +1,6 @@
 ## What proxies are used?
 
-Incognito uses Ultraviolet as its only proxy.
-
-Check [Proxy sources](https://github.com/IDontCodee/Incognito#proxy-sources) for a link to the Ultraviolet GitHub repo.
+Incognito uses [Ultraviolet](https://github.com/titaniumnetwork-dev/Ultraviolet) as its only proxy.
 
 ## Known Ultraviolet limitations.
 
