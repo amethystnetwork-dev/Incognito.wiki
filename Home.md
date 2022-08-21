@@ -1,15 +1,18 @@
-Welcome to the Incognito wiki!
+# Wiki
+
+Welcome to the wiki!
 
 Here you can find info not on the README.
 
 Check the sidebar to see all the wiki pages.
 
-## How to deploy to my own server?
+# About
 
-Check the sidebar please. I don't want to have to list every page I add on the homepage.
+This is a unofficial Incognito easy deployment version with [TompHTTP bare server](https://github.com/tomphttp/bare-server-node) included.
 
-## Is this official?
+The bare server backend is taken from UV-Node
 
-This repo is not official.
+Incognito is a Titanium Network official proxy site
 
-Check out [Fog Network](https://github.com/FogNetwork/), they make nice proxy sites! ( Update: Fog left the proxy community. Check out the fork of Tsunami: https://github.com/IDontCodee/Tsunami-2.0 )
+<a href="https://discord.gg/J3VPy5Vy8x" title="Titanium Network Discord">
+<img src="https://invidget.switchblade.xyz/unblock?theme=light"></a>
