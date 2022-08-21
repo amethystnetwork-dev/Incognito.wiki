@@ -11,6 +11,7 @@
 </div>
 
 * [Add custom themes & Games](https://github.com/IDontCodee/Incognito/wiki/Add-custom-themes-and-games)
+* [Add webretro](https://github.com/IDontCodee/Incognito/wiki/webretro)
 * [Use on your own server](https://github.com/IDontCodee/Incognito/wiki/Use-on-your-own-server)
 * [What proxies are used?](https://github.com/IDontCodee/Incognito/wiki/What-proxies-are-used%3F)
 
