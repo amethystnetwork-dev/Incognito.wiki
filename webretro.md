@@ -13,7 +13,7 @@ To install webretro, use the install script:
 
 If it says `./webretro.sh: Permission denied` run:
 ```bash
-chmod +x webretro.sh
+chmod u+x webretro.sh
 ```
 
 You can add webretro ROMS to the games page just like normal games, but with this format instead
