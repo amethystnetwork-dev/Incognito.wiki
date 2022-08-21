@@ -1,3 +1,7 @@
+If you need help, you can join [our discord](https://discord.gg/J3VPy5Vy8x).
+
+## Install webretro
+
 Webretro is not included by default.
 
 To install webretro, use the install script:
