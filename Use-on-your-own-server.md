@@ -21,12 +21,10 @@ If you are on windows:
 C:\Users\user\Incognito>
 `
 
-To install dependencies, run the following commands. You will only need to do these once.
+To install dependencies, run the following command. You will only need to do these once.
 
 ```bash
 npm install
-
-git submodule update --init --recursive
 ```
 
 To start Incognito, run:
