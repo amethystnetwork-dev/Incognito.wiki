@@ -10,7 +10,7 @@ Check the sidebar to see all the wiki pages.
 
 This is a unofficial Incognito easy deployment version with [TompHTTP bare server](https://github.com/tomphttp/bare-server-node) included.
 
-The bare server backend is taken from [Ultraviolet-App](https://github.com/titaniumnetwork-dev/Ultraviolet-App)
+The bare server backend is taken from [examples/static.js](https://github.com/tomphttp/bare-server-node/blob/master/examples/static.js)
 
 Incognito is a Titanium Network official proxy site
 
