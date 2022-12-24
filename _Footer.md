@@ -1,1 +1,1 @@
-[IDontCodee/Incognito](https://github.com/IDontCodee/Incognito) Unofficial Incognito easy deployment version.
+[amethystnetwork-dev/Incognito](https://github.com/amethystnetwork-dev/Incognito) Unofficial Incognito easy deployment version.
