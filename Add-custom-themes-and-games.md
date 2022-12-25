@@ -44,4 +44,5 @@ Working example:
 
 ## Add Themes
 
-This part is coming soon!
+To add a theme, first open the file in `static/css/appearance.css`
+
