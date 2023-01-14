@@ -1,1 +1,0 @@
-[amethystnetwork-dev/Incognito](https://github.com/amethystnetwork-dev/Incognito) Unofficial Incognito easy deployment version.
